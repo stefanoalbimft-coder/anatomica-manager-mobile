@@ -1,4 +1,4 @@
-ANATOMICA MANAGER MOBILE 0.8.4 — COLLAUDO
+ANATOMICA MANAGER MOBILE 0.8.5 — COLLAUDO
 
 1. Non sostituire i file dell'app Anatomica PT (trainer). Aggiorna il repository amministrativo mobile già esistente (anatomica-manager-mobile). Carica i file di questo ZIP nella root. Non pubblicare CSV, password o chiavi private.
 2. GitHub Pages: Settings > Pages > Deploy from a branch > main / (root). Apri il link HTTPS pubblicato. In alternativa usa un progetto Cloudflare Pages separato; _headers viene applicato da Cloudflare Pages, non da GitHub Pages. Il codice non contiene una chiave service_role; usa la stessa chiave pubblicabile della versione PC.
